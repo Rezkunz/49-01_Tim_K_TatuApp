@@ -59,3 +59,7 @@ Route::middleware('auth')->group(function () {
 Route::get('/api/mahasiswa-ta', function () {
     return \App\Models\MahasiswaTa::all();
 });
+
+Route::get('/api/topik', function () {
+    return \App\Models\Topik::all();
+});
